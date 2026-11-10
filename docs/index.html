@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LifePilot – il tuo assistente personale quotidiano</title>
+<meta name="description" content="LifePilot: agenda, finanze, auto, salute e scadenze in un'unica app. I tuoi dati restano sul telefono.">
+<style>
+  :root { --fg:#1d2330; --muted:#5b6475; --card:#f4f6fa; --accent:#1e9be0; }
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, Segoe UI, Roboto, sans-serif; margin: 0; color: var(--fg); line-height: 1.6; }
+  header { padding: 56px 16px 32px; text-align: center; background: linear-gradient(160deg, #1e9be033, transparent 60%); }
+  header img { width: 96px; height: 96px; border-radius: 24px; }
+  h1 { margin: 12px 0 4px; font-size: 2rem; } h1 span { color: var(--accent); }
+  main { max-width: 900px; margin: 0 auto; padding: 16px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+  .card { background: var(--card); border-radius: 16px; padding: 16px; border-left: 4px solid var(--c); }
+  .card h3 { margin: 0 0 4px; font-size: 1.05rem; }
+  .muted { color: var(--muted); }
+  footer { text-align: center; padding: 32px 16px; font-size: .9rem; }
+  a { color: var(--accent); }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e6e9ef; --muted:#9aa3b2; --card:#1b2029; } body { background: #12151b; } }
+</style>
+</head>
+<body>
+<header>
+  <img src="icon.png" alt="LifePilot" onerror="this.style.display='none'">
+  <h1>Life<span>Pilot</span></h1>
+  <p class="muted">Agenda, finanze, auto, salute e scadenze in un'unica app.<br>Tasks, finance, car, health and deadlines in one app.</p>
+</header>
+<main>
+  <div class="grid">
+    <div class="card" style="--c:#4dd0e1"><h3>Timeline</h3><p>La tua giornata in ordine di tempo · Your day at a glance</p></div>
+    <div class="card" style="--c:#ffa24c"><h3>Agenda</h3><p>Attività ricorrenti e promemoria · Recurring tasks & reminders</p></div>
+    <div class="card" style="--c:#2ec4a6"><h3>Finanze · Finance</h3><p>Entrate, uscite, statistiche interattive · Income, expenses, interactive stats</p></div>
+    <div class="card" style="--c:#6c8cff"><h3>Auto</h3><p>Rifornimenti, consumi, manutenzioni · Refuels, consumption, maintenance</p></div>
+    <div class="card" style="--c:#ff6b81"><h3>Salute · Health</h3><p>Health Connect, farmaci, visite · Health Connect, medicines, visits</p></div>
+    <div class="card" style="--c:#b57bff"><h3>Scadenze · Deadlines</h3><p>Bollo, assicurazione, documenti · Taxes, insurance, documents</p></div>
+  </div>
+  <h2>Privacy</h2>
+  <p>I tuoi dati restano sul telefono: nessun account, niente pubblicità. · Your data stays on your phone: no accounts, no ads.</p>
+  <p>Lingue · Languages: Italiano, English, Español, Français, Deutsch, Português (Brasil e Portugal).</p>
+</main>
+<footer>
+  <a href="privacy.html">Privacy</a> · <a href="terms.html">Termini / Terms</a> · <a href="delete-data.html">Eliminazione dati / Data deletion</a> · <a href="mailto:info@candelab.net">info@candelab.net</a><br>
+  <span class="muted">© 2026 CandeLab</span>
+</footer>
+</body>
+</html>
